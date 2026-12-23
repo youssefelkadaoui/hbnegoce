@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>توجيه...</title>
+  <script>
+    // GitHub Pages clean URL redirect
+    // Handles /admin/login -> /admin/login/
+    var path = window.location.pathname;
+    if (path.endsWith('/admin/login') && !path.endsWith('/admin/login/')) {
+      window.location.replace(path + '/');
+    }
+    // Handle other clean URLs if needed
+    document.write('<p style="text-align:center;padding:50px;font-family:Cairo,sans-serif;color:#66809e;">جاري التوجيه...</p>');
+  </script>
+</head>
+<body></body>
+</html>
