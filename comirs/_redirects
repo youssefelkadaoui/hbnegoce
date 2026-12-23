@@ -1,3 +1,0 @@
-# Netlify Redirects for clean URLs
-/admin/login     /admin/login/     301
-/admin/login/    /admin/login/index.html   200
